@@ -1,0 +1,747 @@
+{
+  "data/argoverse/clips/05fa5048-f355-3274-b565-c0ddc547b315.mp4": {
+    "sha256": "f4ae3f4c68d262b62314a15984f149b775f2bcd3af6a68ef262c8002018a023b",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/0aa4e8f5-2f9a-39a1-8f80-c2fdde4405a2.mp4": {
+    "sha256": "b95411f1070ccf785b6b0d3d79844d950a75ea98a70fcd0bae55e46a9148a90a",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/0b5142c1-420b-3fea-9e98-b87327ae22c6.mp4": {
+    "sha256": "e142755d0c5864b5f3ab4215879a443b5309b667627aa3b082bfc406261944bf",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/11ba4e81-c26f-3cd1-827d-b6913bcef64e.mp4": {
+    "sha256": "8556dcb56a104e4cfcbbe94c172c3dd67754f536d11f50639fceb15c26d80083",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/182ba3f7-b89a-36cc-ae40-32a341b0d3e9.mp4": {
+    "sha256": "de42c5e07ce6a630bb9e280e0d0c265c5dcb96f3ab009e1609bfc06cc9b0dd26",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/185d3943-dd15-397a-8b2e-69cd86628fb7.mp4": {
+    "sha256": "483e22aeedd8541051ce6355da0d9b36cc3f11f797eedc40daec79102576cf06",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/1f434d15-8745-3fba-9c3e-ccb026688397.mp4": {
+    "sha256": "ce694618f3ae4dff986da5e9daf848abebb8a976678953c58f6dcca249e46bdd",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/20d47f81-46e8-3adf-a0ca-564fbb5c599d.mp4": {
+    "sha256": "7e2d95fd21ae49bbd745ffeb929909789dd4f64cefb7d84f9b74d547a96a96fb",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/20dd185d-b4eb-3024-a17a-b4e5d8b15b65.mp4": {
+    "sha256": "fcaf7b3f89f39baf4f510fdc97c4d27657058a33de8e404a77e3f8d00ab72242",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/214e388e-cbd7-3dde-a204-d2ec42298808.mp4": {
+    "sha256": "fa426e0aab070a37e7a342939eabc9126795cd515dc1253f38a6a7da7e5040e5",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/27c03d98-6ac3-38a3-ba5e-102b184d01ef.mp4": {
+    "sha256": "6da3e65cd8c3c42ca9eaf15e2a74ed16029f02537f67c7718103d351a06ff9c8",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/280269f9-6111-311d-b351-ce9f63f88c81.mp4": {
+    "sha256": "252225d48f31225b830413c24dd1c4edf4db83a4906d067e46403525ee30bb2e",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/29a00842-ead2-3050-b587-c5ef507e4125.mp4": {
+    "sha256": "6ecad359e2e65901ad2ac1c153710025506d3bd5202efbed34b7651d257922dc",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/2c652f9e-8db8-3572-aa49-fae1344a875b.mp4": {
+    "sha256": "bf037a276335fe24cc180909f5c1a9f0f8b97f249cc96993aa614017f265ed1a",
+    "label": "ambiguous",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/2e3f2ae7-9ab9-3aef-a3ce-a0a97a0cb1ab.mp4": {
+    "sha256": "d9058001cd16b13afadc8f3089ce8a9791f0c5e796b1c42c75c27071deca7b7e",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/36aec72e-5086-376c-b109-295b128e77e1.mp4": {
+    "sha256": "bd3d408ae1dc2aa98515497fd5ca9031f4cbfbe905fde591e8d5fa3d30201af4",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/3b3570b4-7b0b-3268-a571-b0889dbf40b6.mp4": {
+    "sha256": "292fda83693ccd5f3e3333382ad0e9541d422eeea7d0402e9f6bab948f5c5485",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/3de5b5d6-68c4-3c95-84ed-be7c83d829f8.mp4": {
+    "sha256": "d2af2fab360e2ecbaa37673d80b80d373bdd11cbfe00b87cc331f891c1788540",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/44adf4c4-6064-362f-94d3-323ed42cfda9.mp4": {
+    "sha256": "4f7911b3b5d2cd8092720309dff76c7d1f1926c74c0db3c52a78316fef05c421",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/4e3fedbb-847c-3d5b-8a62-c9ff84550985.mp4": {
+    "sha256": "099fd45560e535b94f7c81ad7ac452d0538b2cfacb586e966fde4c7015c96a79",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/52971a8a-ed62-3bfd-bcd4-ca3308b594e0.mp4": {
+    "sha256": "79e7997254d7f28115f76a0cc5b5a8c77af586aaabd13b994c3a16bf4c946015",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/58fed0d4-97d5-469b-89a4-4394838e10c7.mp4": {
+    "sha256": "aaf0a36da56fc1f457beb25760ebcaf0d95da17cd2bf8489f5d097716e4c3b67",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/65387aee-4490-38b9-8f4f-1fc43bd4ac06.mp4": {
+    "sha256": "e8aa71f9a0d74699f2160305433217c77945864f767cc0d67598f2045720e754",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/6803104a-bb06-402e-8471-e5af492db0a8.mp4": {
+    "sha256": "5339a653c9ab1bd79406c397fcc4f282ed2e60154d63c381537a83929147832f",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/7039e410-b5ab-35aa-96bc-2c4b89d3c5e3.mp4": {
+    "sha256": "c36bca1a746fbaca2b36830591e3b00078b90838865dc72421ba1db4eac7c739",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/72cf3ca1-1a9e-3254-bca0-29c62521e454.mp4": {
+    "sha256": "5fd6e6e23dabbf5f6adf51c76f9469fd2fc3a386056ef41e2ff3f6d96c05931e",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/76916359-96f4-3274-81fe-bb145d497c11.mp4": {
+    "sha256": "c8002ecec66f595f295538de2ffba3e629a13d85a744f7189e8b74439d68453b",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/78683234-e6f1-3e4e-af52-6f839254e4c0.mp4": {
+    "sha256": "787ff107fd219510bb8ad052829cffa4da67d94aece52d82911d486d230db307",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/78da7b7e-8ddf-3c7d-8716-eaa890106dd3.mp4": {
+    "sha256": "bc6400868ec2394286fc8c1b918502b488f4339b69ea1b8a1331a24148864472",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/78f7cb5c-9d51-34f0-b356-9b3d83263c75.mp4": {
+    "sha256": "9935af3813829b8452c8d64a851af9a73691248e05ab3d1b7e2cfbb28fcc7fc5",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/7a2c222d-addc-30b2-aac6-596cb65a22e3.mp4": {
+    "sha256": "a28877c2df376970ad5fca8c5cf69039dad48d42227e1998cc6f4ea5fcd1ec95",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/7e4d67b3-c3cc-3288-afe5-043602ea3c70.mp4": {
+    "sha256": "a5ea78d924aa490060feaa9c54c20cf91cb534a152d60e5de0f30f36bf6558fd",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/858d739b-a0ba-35aa-bafc-4f7988bcad17.mp4": {
+    "sha256": "ea9b48cd9a8b37c261c77bdbf1770db803c8b8fe527e905316ff0f57fbf8c7c7",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/87ca3d9f-f317-3efb-b1cb-aaaf525227e5.mp4": {
+    "sha256": "fbaf1147dc95b1c909b51478639a3c5a72c9a3887d998be10696cef06e812a5a",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/88f47a10-87b4-3ea8-a0c7-a07d825b647d.mp4": {
+    "sha256": "4c894a5a89fdbfa6e33cf258572e046bf8e66d534611f814c2ce94d2d640613d",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/92b900b1-ac4a-3d41-b118-e42c66382c91.mp4": {
+    "sha256": "6b95b6e3ac23c6374716f5bafcb71d8ad7f1f51a8e5cfad2e4ea7c9192e9441d",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/a060c4c1-b9fc-39c1-9d30-d93a124c9066.mp4": {
+    "sha256": "02a7c9167296902cbe7b9d85d525746478eb8087b57420ef8747bf2b14057975",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/a91d4c7b-bf55-3a0e-9eba-1a43577bcca8.mp4": {
+    "sha256": "7cc0f7a2545f4447cd4c5d3338eb2ce012c69f65aa5918d1be2f01a73e8861d9",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/b19f3c1a-a84a-3a2d-8d1b-8a4ae201020b.mp4": {
+    "sha256": "60ca376f53409efc7b190f7c602e0d7b913e1cd9fb303716195178081477b346",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/b50c4763-5d1e-37f4-a009-2244aeebabcd.mp4": {
+    "sha256": "a185929d820822c691b0d39b65974bc0bc1ee281882f73c3e729745fbbe40511",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/b6e967f6-92bc-3bf5-99c9-1b0c4649fd67.mp4": {
+    "sha256": "dfb2359eeb89c21b16d2028faa683d67f2e09d59c38a40bb73599095202d9464",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/b8489c02-60d0-3f44-a3b4-9de62830d666.mp4": {
+    "sha256": "757c158141c446f17cd456625426577f9174fcd7a694c4bb802bae023ddda813",
+    "label": "ambiguous",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/ba67827f-6b99-3d2a-96ab-7c829eb999bb.mp4": {
+    "sha256": "91acda92036507e8576f04c6327e13c5f22ab7d6365e5fa544943563db544c19",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/bd90cd1a-38b6-33b7-adec-ba7d4207a8c0.mp4": {
+    "sha256": "d6cdbbd5ac7da429a84c306d1f6612d9a7632f58114b2e77ff1613481d3fbdbc",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/bdb9d309-f14b-3ff6-ad1f-5d3f3f95a13e.mp4": {
+    "sha256": "5ec3d2b4fbb377fcce9677d0b6a855579c733e522b2d35ce5afd87e7f8f0b291",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/bf382949-3515-3c16-b505-319442937a43.mp4": {
+    "sha256": "3c2141eebe0f4db2cc3801310762941218bdab187a8d531fed4fcffb05bde354",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/c222c78d-b574-4b9d-82e1-96a4f3f8bb27.mp4": {
+    "sha256": "5c2d1c42f4484734138dcd64b592db8d487db21a9f921e382febe97d07cbe00c",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/c2d44a70-9fd4-3298-ad0a-c4c9712e6f1e.mp4": {
+    "sha256": "2fdf7c1a6bb5ead498f0a204c1a670960c15c1ed7812ffc9990df977a543a85e",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/c85a88a8-c916-30a7-923c-0c66bd3ebbd3.mp4": {
+    "sha256": "d19d512ba28fe101c3feadd7c1bb76869076ce589f809222548205efba279e00",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/c865c156-0f26-411c-a16c-be985333f675.mp4": {
+    "sha256": "05c3f3bcdfdd94571fcff3898ad76472e191daaf01acc72dd46f35a82accc098",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/cae56e40-8470-3c9c-af75-6e444189488f.mp4": {
+    "sha256": "a9e03dc500289cb59c330dbb3c4ab249d077a1cde3e4324c8585a2bb4b810a53",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/cf5aaa11-4f92-3377-a7a2-861f305023eb.mp4": {
+    "sha256": "23acee3867add5024ab4e79bc52bdf38ecc85053c24470211db311e13479590a",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/d1395998-7e8a-417d-91e9-5ca6ec045ee1.mp4": {
+    "sha256": "9d9fe9f77f0c3a71efa399adb9405191e4c9a19c4a66e1d72c334440ea9749ad",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/d3ca0450-2167-38fb-b34b-449741cb38f3.mp4": {
+    "sha256": "34a5ec9aa03f6e54c1f18bcd9eeea8ff7b2879386387df01b3d0c5b2c674a38d",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/d46ff5df-95e8-32da-a0d7-87f7b976a959.mp4": {
+    "sha256": "256cb94571b1dc7b31fab595852571ba0e0745c6b8b8a415294c0ccc7e10a777",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/d5d6f11c-3026-3e0e-9d67-c111233e22de.mp4": {
+    "sha256": "c4bb0fa39556df4e6f2280515c8c0ab2dbe31add3c89f53d3966bdffa06094b4",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/d770f926-bca8-31de-9790-73fbb7b6a890.mp4": {
+    "sha256": "2c2b5c0e462bde8067824b7255b156f120685491efb82c15846e683939a729cd",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/dc9077b9-2fe0-3d18-9b97-8067ff090874.mp4": {
+    "sha256": "6758f2810ab6b233746d15cbb21652483aa0b8be908cda1996dae3ab92790eac",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/de56b100-508b-3479-81fe-735349f8e8de.mp4": {
+    "sha256": "8ba4384fa9a18826fcb1bf693e4bab1f432783da99f37c4c2d4748bbd4fd9caf",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/de9cf513-a0cd-3389-bc79-3f9f6f261317.mp4": {
+    "sha256": "6de55e278b78f2a9017d03ebf64a2289c168ffc345da441310f7a1816e6e2b22",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/e0ea281b-6956-3605-b720-71b54ec87d25.mp4": {
+    "sha256": "3b555e475b6dbe47fbb5ceb41950d6cfb924bb0aac03e1ba8002e8032214f44e",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/e13c06cb-cd01-380e-946f-6d92ac1af49d.mp4": {
+    "sha256": "11414244d60e90ea1f421f9070a00f1814fe0be3363a915cda74952b0a4ba6d4",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/e42aa296-0e5d-4733-87ec-131a82f917bc.mp4": {
+    "sha256": "ae5ae885e2d354f0f2052377907949a5b060395f2750d951e334aba13f4e0884",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/e72ef05c-8b94-3885-a34f-fff3b2b954b4.mp4": {
+    "sha256": "54b9cc2d4770db43b2d350501da10bf0e3318e72a6b4d3b51be0f1cf4f17be62",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/e8c9fd64-fdd2-422d-a2a2-6f47500d1d12.mp4": {
+    "sha256": "728a7920d29a41f55b76a0a159d6adafb399acb78068948c482d981298c51208",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/ecbe6def-7560-352c-8822-b2b92613e1e4.mp4": {
+    "sha256": "e712d9f18fa7753a9ef183e409fdee6097bd5eaaf3897e4898149760fd2a5d4b",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/f1275002-842e-3571-8f7d-05816bc7cf56.mp4": {
+    "sha256": "13abc0572f2a511e00e2f68a92a8785388e118236aec586ce03d2627f57a6007",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/f292cc5c-7a90-360d-b62a-074c643bdf59.mp4": {
+    "sha256": "7fd82063b5d58576bd65524ca65ff49825cb6f3872a006e11969e990149e0134",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/f4c94798-4d77-36ab-bdc5-c1194e5e7aff.mp4": {
+    "sha256": "599d189d27de045d06d7fa27cc7873b2dd8171a25bad6bc27fd091401ca50e7d",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/fbd62533-2d32-3c95-8590-7fd81bd68c87.mp4": {
+    "sha256": "ebb9b5e88e7c1a3acaf981d1298d6ad448b9c055c04727e1335f06293f6f439a",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/fbee355f-8878-31fa-8ac8-b9a45a3f130a.mp4": {
+    "sha256": "cc64b0d7e5121ca0f83a5d04696991c73f8c8a91f3d2823dae5d25cf011dd1e1",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/ff0dbfc5-8a7b-3a6e-8936-e5e812e45408.mp4": {
+    "sha256": "03226fa2502d031b54f7f52bf304fa38263c85b67bb28f113fabe1ede2709bb0",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/02678d04-cc9f-3148-9f95-1ba66347dff9.mp4": {
+    "sha256": "2eb5ed4d330f90d618e8daa65b69b17cf655e3904c672e898c6778f78c384e9b",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/070bbf42-31d3-3aa9-aca4-c262afc9077d.mp4": {
+    "sha256": "c251359ce426d8c4aa14673780a20642ef05adf6e8d6ebb2e209127549df63e4",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/0c3bad78-9f1e-395d-a376-2eb7499229fd.mp4": {
+    "sha256": "7127032d3682e9e84377ebaac5c098e42eb6a6b3a02de239359d82dff9a9c3bd",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/15ec0778-826e-3ed7-9775-54fbf66997f4.mp4": {
+    "sha256": "1e591e7ae7a1170e755475bdc343ada2b9f608d9da797f2f5e929c2e3374be9e",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/20bcd747-ef60-391a-9f4a-ae99f049c260.mp4": {
+    "sha256": "42321855dd2435aa8200f75a579995bf82ce1e39e55a6be12df5c233a5673bea",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/24642607-2a51-384a-90a7-228067956d05.mp4": {
+    "sha256": "4d29877d67a44e57a007dd21200ab4c2d5ca13a2a23f3aec9020599f9167b631",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/25e5c600-36fe-3245-9cc0-40ef91620c22.mp4": {
+    "sha256": "d36e515710ac440b866ce5176b171c55b3903cd2fa9ee15f6a86f2ffcec8e7b6",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/2ff4f798-78d9-3384-87e9-61928aa4cb6d.mp4": {
+    "sha256": "58ca5a44fbad088e8abeedde0718c8e23f3f374dfa4d94dd1a3874dd001f1613",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/42f92807-0c5e-3397-bd45-9d5303b4db2a.mp4": {
+    "sha256": "3a3378da240838cefb92c8016588a40fc19abcd58b94c3609260b64f5a8493c7",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/472a240a-10cd-39cd-8681-558f7c7cf868.mp4": {
+    "sha256": "f5e38976d251d1e4d5d6faddcf74909209efba25357f0db234b6b5fabb873791",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/5f278cdd-ca28-3c53-8f5c-04e62308811d.mp4": {
+    "sha256": "dccc88bc8bf3850bcd4120fab41241e84792628eacdfe23b8c3795e072bde8a7",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/6f128f23-ee40-3ea9-8c50-c9cdb9d3e8b6.mp4": {
+    "sha256": "582a8863e30420dbe40e5bdc862dd25ce8d834e130a5ccfb93533082de926ad6",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/7606de8d-486c-4916-9cbb-002ee966f834.mp4": {
+    "sha256": "3c6dc50610566b0e53f9ee550b097b6f9af7f8cef6262598a29cc3a5fbc4338c",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/77574006-881f-3bc8-bbb6-81d79cf02d83.mp4": {
+    "sha256": "e49345b7bd70b9e6b73804d235466e4cfbe30514c9765bdea72cb4cc5d7df67e",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/7de2e535-81df-3d5f-a5ca-62e4b940eb54.mp4": {
+    "sha256": "752ca2aa2b572d4ffbccf24688c1e49e60cf5cd1732827dbaa8d3e06cc12cb26",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/95bf6003-7068-3a78-a0c0-9e470a06e60f.mp4": {
+    "sha256": "6e48d2024781357ad009ffe7ddce74aa2037fcfac86b2d1ff5a0ba3ee02a3706",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/9e9bcfb7-601d-3d80-bc12-ef7025174beb.mp4": {
+    "sha256": "acb593fa79d859ab33d434af632ee54c7ec1f393baf6502478c8968750e16bf8",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/a1589ae2-2678-310e-91cc-c4b512cd7fa5.mp4": {
+    "sha256": "98fbd43283fab3e205e62ab439407b745253794124d82cbeb1d881fcf7cbdcaa",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/cd22abca-9150-3279-87a4-cb00ba517372.mp4": {
+    "sha256": "eecb4743b9fdda85cba780d4a92ad7ed700322ed227815df1b0d833839b4df3e",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/f3cd0d0d-8b71-3266-9732-d9f0d5778eb6.mp4": {
+    "sha256": "7d1f278e7de6db7cf08941311ae17ed415d042a734c6d98b1f04786574f6a158",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/f668074d-d6c6-3ea7-a7b5-aad0a1203b03.mp4": {
+    "sha256": "24d9b4ce9fe81a46f8162438add24e273e29e3d73c9a906a15b3e5464232cc0a",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/0fb7276f-ecb5-3e5b-87a8-cc74c709c715.mp4": {
+    "sha256": "5a579350e25cc7ba5c91ca205e750383fee67ea1f3e846f722c35615d91ee4e1",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/201fe83b-7dd7-38f4-9d26-7b4a668638a9.mp4": {
+    "sha256": "c93251f8ea5187659919916e6eaedc1596b1602500d34e1190ac941e9d03d468",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/4c33fc38-5e59-34f8-96ba-4e5a404d3988.mp4": {
+    "sha256": "13395b5ea9028dd6b8c611721aaafdc30192b86e59f74847dd1655c82fa97af2",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/52071780-5758-3ed4-8835-0d64ecdc5575.mp4": {
+    "sha256": "382d4f4ec0476916626c0c0a452407f36fac7dfef43584d1d2b209bb10458b09",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/5589de60-1727-3e3f-9423-33437fc5da4b.mp4": {
+    "sha256": "261fa7e0953ead48aedd4919fdb4fb836805474650159cf606fd4997cf513ee7",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/58e82365-03bc-3b2f-b55a-a4ad0e3e792d.mp4": {
+    "sha256": "4307397f7e585b3662f2e7ffcf03a9ecea9fef27c80dcec37280cb7480ff8033",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/6aaf5b08-9f84-3a2e-8a32-2e50e5e11a3c.mp4": {
+    "sha256": "dc91d2c3c725f9fdd0d6c1e91124a4f240ee5a770f56707fbf0e509d31d76c68",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/7dbc2eac-5871-3480-b322-246e03d954d2.mp4": {
+    "sha256": "012ff388df837468947a719f77546109e9dac8fb02afc2f6b0ed2e137118e062",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/7fab2350-7eaf-3b7e-a39d-6937a4c1bede.mp4": {
+    "sha256": "217339634c48d409f4a1a8758627e3d63600d7d03146961451c1511b2831e489",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/9a448a80-0e9a-3bf0-90f3-21750dfef55a.mp4": {
+    "sha256": "1321dd8073497d6606515b31ea74421a06971f3d0f2aba621a5f474e1e012f5c",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/adf9a841-e0db-30ab-b5b3-bf0b61658e1e.mp4": {
+    "sha256": "47f670467183d6dd3638e753304d0e3534b22f3a4f8b74aab7bb99b46c82b4bd",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/b213af37-7d89-342d-ae39-8a3c72159a01.mp4": {
+    "sha256": "e1a563abf723bb1efb14449c52b4f5fb61244a8e847c1356c3241a89b9b9a2b6",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/b6500255-eba3-3f77-acfd-626c07aa8621.mp4": {
+    "sha256": "a78af98b0f3e48bd2ef6aff62847471d9cc5e93a4495fbfe6a638e1d0979d4f0",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/d5fa4d54-74ba-369c-a758-636441ad7f07.mp4": {
+    "sha256": "c629751104d96cfa80c0ca1b215fc5358b3f0db9624574318391e3e5e78b85dd",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/d89f80be-76d0-3853-8daa-76605cf4ce5e.mp4": {
+    "sha256": "85717830517f655098b6f3d38b98ee621aad1a185ec5591999291af638c195e3",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/dafe14f5-825c-4e7a-9009-6dfdfdd5b030.mp4": {
+    "sha256": "2258b9d9e598fab94ca1543e63efd1c0a5e49e821f3b592fb15e14ba460885f4",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/e1d68dde-22a9-3918-a526-0850b21ff2eb.mp4": {
+    "sha256": "f26285bfb0a1498d0838c972a7931b555e6b268d071be5cb2d5aa4083bbca25a",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/f2576c8a-da9b-450e-88cf-a70af1b0eadf.mp4": {
+    "sha256": "e0a7437ca59e5bfa5910debebd926c8c76bc592f2459dfa7e63c17e7d03b2153",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/f6cc0ebf-fc6a-3bf2-8bcb-76d8c43f194e.mp4": {
+    "sha256": "eb2d0a3a7abd856104892c6fe4a5cb322c7a26f53f28acf9f40cf2a5f9c581c3",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/04994d08-156c-3018-9717-ba0e29be8153.mp4": {
+    "sha256": "0263a4f16a437691e8adfc588f45dfe91b84b2c707046bfcf91bf3d79abe0936",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/0b86f508-5df9-4a46-bc59-5b9536dbde9f.mp4": {
+    "sha256": "0fcf6466aad6b96edee9b51c721224448d3240dbe5de4e413457f3a22e490ad0",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/19f53e16-9f99-3035-9672-7e860f3b0048.mp4": {
+    "sha256": "d1e9422c942054b819383fb3538fc8d31585a4ed61b70b2351375c3fddb81213",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/1da4a0aa-22ae-3958-856d-05303de1f576.mp4": {
+    "sha256": "772422289c33266dbe4e5ec319cc04c71edf154f365597f3b3f810dfc5a5da60",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/27be7d34-ecb4-377b-8477-ccfd7cf4d0bc.mp4": {
+    "sha256": "c4c6d3f31aa854cba3b3b76cfdaef5f83e5cf1551901575885ac641d6552c8cf",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/335aabef-269e-3211-a99d-2c3a3a8f8475.mp4": {
+    "sha256": "b9212c57f4a9eb27c5bf65d76dc4ac8af49e84008e5b8fd28e5380fe94817539",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/47286726-5dd4-4e26-bd2d-5324f429e445.mp4": {
+    "sha256": "8a022d5e2a907c1fd3bc90a16176c148f9c1454befef108682102857f5f0b79c",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/5f8f4a26-59b1-3f70-bcab-b5e3e615d3bc.mp4": {
+    "sha256": "96e5ad044cd5eea8477c0f2264cb70b20ed60d1af76340cd29797bc401028f55",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/6c932547-4c11-31d7-b8ef-0c16a13dbfc3.mp4": {
+    "sha256": "479d91eac482d9bf8229e6ea2c68561b8c7a1ec4f5494791f9890de25ad2b132",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/8749f79f-a30b-3c3f-8a44-dbfa682bbef1.mp4": {
+    "sha256": "3e002c34e4152ea7da6fa05e4217c9459dd3cb549416cb0df4b15cc8f7708948",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/9bb1f857-8b61-369f-a537-484c1323ae32.mp4": {
+    "sha256": "968737efa3722fb08c234891e796899ff1f15daad9f976efb435b25df1891d36",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/9f871fb4-3b8e-34b3-9161-ed961e71a6da.mp4": {
+    "sha256": "2af3e8ca3e5ffaabbb5da1dccadd74f674a1cd2c8c965554acd0203cb5629c91",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/a33a44fb-6008-3dc2-b7c5-2d27b70741e8.mp4": {
+    "sha256": "402e850c13ccab752e18714b6e35ecd4d110597c2699cf52f6ea8af5d762059b",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/b5a7ff7e-d74a-3be6-b95d-3fc0042215f6.mp4": {
+    "sha256": "fcf2553bfe9d5a79ff382ce1f8ef3ad494b82ea2cb06056fba772ac5fb87e922",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/bbd19ca1-805a-3c22-8df3-cd7501aa06f3.mp4": {
+    "sha256": "5813b54b30359bb49edcbaf59e6d77d7dcdde6b92c433a8541c010d92c9704fb",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/bf360aeb-1bbd-3c1e-b143-09cf83e4f2e4.mp4": {
+    "sha256": "c130183f9643a487187995b7092cd56645a0c2db3860f6a0295db90fc48f7142",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/ded5ef6e-46ea-3a66-9180-18a6fa0a2db4.mp4": {
+    "sha256": "9cf57ed1e543384cb37a1f21b402ddd3378ff4fc13930669d7eec59222d7c286",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/dfc6d65f-20f5-389d-a5cd-81c1c7ecb11f.mp4": {
+    "sha256": "6347bc30282fe9858fbc6375b9407dc758c08c81f6fd809a8c0512867d9ac3d0",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/e2e921fe-e489-3656-a0a2-5e17bd399ddf.mp4": {
+    "sha256": "c50c608e5815b71900c9244e81271b870880ea607f488be412165f7790946304",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/e50e7698-de3d-355f-aca2-eddd09c09533.mp4": {
+    "sha256": "c4d7237ac934959b17130c9910b22cc96cdf6b94e9bffe7391fb311ee5f4a034",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/eec284b2-840a-3c75-aa42-04d2e309bbe1.mp4": {
+    "sha256": "b71608f4c0a969c59465d2f9122facd75ec7a41c1d25431797ba076c77881fdc",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/02a00399-3857-444e-8db3-a8f58489c394.mp4": {
+    "sha256": "b885422e04980d5a1aa809e8d2195d2e356d9c9c60d4f8525767d7a9f57d0b8b",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/0bae3b5e-417d-3b03-abaa-806b433233b8.mp4": {
+    "sha256": "27fd556cbf669ae57a5fdd881e72addd19eb8936f5059fd2df9a4c55ab9befe3",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/19350c96-623d-4d77-af96-f8c23f00c358.mp4": {
+    "sha256": "658ab5fdfc471551249652adf794cc2ec41c76f03a318f75721c2aa253102562",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/22052525-4f85-3fe8-9d7d-000a9fffce36.mp4": {
+    "sha256": "eec5ff251533e6909a52d2ba0d33b0a176a85125e1000f3e2a16d56ac89af461",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/2f2321d2-7912-3567-a789-25e46a145bda.mp4": {
+    "sha256": "f55c3ab562f6fcf79e59a2c5b0437da7a09cdd5b0588921871625dba29cb3de9",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/3bffdcff-c3a7-38b6-a0f2-64196d130958.mp4": {
+    "sha256": "7eccaa516c53f97732efc326b0ccd5f85a0d8da642926f86dd184f9e9b35fb92",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/51bbdd4d-3065-34ae-b369-b6e0444f34db.mp4": {
+    "sha256": "bbee5b0909f6c6c16461934002f7daaa161174aba2eb0a688644740db511a6b4",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/544a8102-0ef5-3044-921e-dc0544370376.mp4": {
+    "sha256": "3877ddf72ed675835904a294390f31445423ea2d6b0ee27a69b27979cc55cabc",
+    "label": "ambiguous",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/5c0584a3-52a6-3029-b6ff-ca45a19d8aa6.mp4": {
+    "sha256": "2c0c4703debe6d8f5ddadb9deb7cc0f56f38a204dcc7e4731b3726afc8388969",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/91aab547-1912-3b8e-8e7f-df3b202147bf.mp4": {
+    "sha256": "3c22d2b66d52236d52ecb50a78e13aa434164bc45eebe8b8aa636c5b6a662b01",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/a7636fca-4d9e-3052-bef2-af0ce5d1df74.mp4": {
+    "sha256": "cbc2608ef2a5f1710dbab1f9af417a0a820bc294bafc7fedb528ec5792aeee01",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/b2053fdc-0b94-30bc-aee7-5bc6fb7e9f52.mp4": {
+    "sha256": "6ae7e7451429d9347b83575109c0b46bdd4f3e2d96765655d614729fbfd58851",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/b87683ae-14c5-321f-8af3-623e7bafc3a7.mp4": {
+    "sha256": "260a67dad4c8ca300ee68b3db9cf97e3ce0bed7115242179f0965dc8aad949b6",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/c8ec7be0-92aa-3222-946e-fbcf398c841e.mp4": {
+    "sha256": "804611c249c9c58e8e3fef97b06267b399a6561d23128090376fe667bf9013a0",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/da036982-92bf-36a8-b880-4ccf4e20b74e.mp4": {
+    "sha256": "9f8b7f590126098e5c65ae1bce9c0211cbacb3009dc4c14a3a3c057bc86f0f4a",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  },
+  "data/argoverse/clips/dfc32963-1524-34f4-9f5e-0292f0f223ae.mp4": {
+    "sha256": "d47fcc3dbe37367b7ab4d548848c8b000371ee3ac6ec6b88a1b5166fc3a3f177",
+    "label": "no_crash",
+    "method": "single_model_visual_screen_16_uniform_frames"
+  }
+}

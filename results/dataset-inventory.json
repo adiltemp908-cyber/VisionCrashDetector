@@ -1,0 +1,71 @@
+{
+  "previous": 7118,
+  "previous_labeled_windows": 7169,
+  "auxiliary_preimpact_windows": 51,
+  "added": 382,
+  "total": 7500,
+  "prior_manifest_sha256": "33c8170655549798a0bdd56e1591903c1a33e6eb0df7570e6e439d30939fdd89",
+  "combined_manifest_sha256": "855eaef0ad3b1945830ea1a342cb86a47f7125c6da37cbabda636fa6634d66e0",
+  "added_splits": {
+    "publisher": {
+      "no_crash": 38,
+      "crash": 2
+    },
+    "selection": {
+      "no_crash": 16,
+      "crash": 3
+    },
+    "threshold": {
+      "crash": 7,
+      "no_crash": 11
+    },
+    "train": {
+      "crash": 234,
+      "no_crash": 71
+    }
+  },
+  "combined_splits": {
+    "internal": {
+      "crash": 75,
+      "no_crash": 373
+    },
+    "publisher": {
+      "crash": 365,
+      "no_crash": 400
+    },
+    "selection": {
+      "crash": 351,
+      "no_crash": 592
+    },
+    "threshold": {
+      "crash": 258,
+      "no_crash": 503
+    },
+    "train": {
+      "crash": 2030,
+      "no_crash": 2553
+    }
+  },
+  "sources": {
+    "JAAD": 12,
+    "MM-AU CAP-DATA": 196,
+    "CROWD Crash": 150,
+    "CycleCrash": 24
+  },
+  "label_basis": {
+    "single_model_visual_screen_12_frames": 111,
+    "publisher_accident_flag_and_contact_frame": 196,
+    "publisher_model_description_and_event_kind": 54,
+    "publisher_accident_free": 6,
+    "publisher_severity": 15
+  },
+  "added_near_misses": 18,
+  "added_crash_roles": {
+    "unknown": 197,
+    "third_party": 31,
+    "own": 18
+  },
+  "candidates": 2101,
+  "eligible": 473,
+  "historical_files_checked": 11306
+}

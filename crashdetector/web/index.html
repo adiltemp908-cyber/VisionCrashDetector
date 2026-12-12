@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20251f">
+  <title>Clip analysis · VisionCrash</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/workspace.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+    <symbol id="film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></symbol>
+    <symbol id="pulse" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"/></symbol>
+    <symbol id="scan" viewBox="0 0 24 24"><path d="M3 8V4h5m8 0h5v4M3 16v4h5m8 0h5v-4M2 12h20"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  </svg>
+  <header class="masthead"><div class="wrap mast-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>VisionCrash</div>
+    <span class="mast-divider"></span><span class="workspace-label">Analysis workspace</span>
+    <span class="local"><i></i>Local session</span>
+  </div></header>
+  <main class="wrap">
+    <div class="title-row"><div><h1>Clip analysis</h1><p>Review road footage and run the crash detection model.</p></div>
+      <div class="upload-action"><button id="upload-btn" class="upload-btn" aria-describedby="upload-limit"><svg><use href="#upload"/></svg>Upload clip</button><small id="upload-limit">Up to 60 s · 100 MB</small></div>
+      <input type="file" id="file" accept="video/*,.avi,.mkv,.mov,.m4v" hidden>
+    </div>
+    <div id="notice" role="alert" hidden></div>
+    <div class="analysis-grid">
+      <section class="panel video-card" aria-labelledby="video-label">
+        <div class="panel-head"><h2 id="video-label"><svg><use href="#film"/></svg>Video preview</h2><span id="source" class="source">No clip</span></div>
+        <div class="stage" id="stage">
+          <video id="player" controls playsinline preload="metadata" aria-label="Selected road footage"></video>
+          <span id="player-msg">Select a sample or upload a clip.</span>
+          <div class="drop-hint">Drop video to open</div>
+        </div>
+        <div class="clip-info"><div class="file-icon"><svg><use href="#film"/></svg></div>
+          <div class="clip-text"><h3 id="clip-title">No clip selected</h3><span class="mono" id="clip-file">MP4, MOV, WebM or AVI</span></div>
+          <span id="clip-duration" class="duration mono">—</span>
+        </div>
+      </section>
+      <section class="panel prediction" aria-labelledby="prediction-label">
+        <div class="panel-head"><h2 id="prediction-label"><svg><use href="#pulse"/></svg>Model prediction</h2></div>
+        <div class="prediction-body">
+          <div class="verdict" id="verdict" aria-live="polite">
+            <div class="verdict-label"><span class="signal-dot"></span>CLIP VERDICT</div>
+            <h3 id="result-title">Awaiting analysis</h3><p id="result-note">Run the model on the selected clip.</p>
+          </div>
+          <div class="score-line"><span>Crash score</span><strong class="mono" id="score">—</strong></div>
+          <div class="meter"><div id="fill"></div><span id="cutoff" hidden></span></div>
+          <div class="scale mono"><span>0.00</span><span>1.00</span></div>
+          <dl><div><dt>Decision threshold</dt><dd id="threshold">—</dd></div>
+            <div><dt>Vehicle involvement</dt><dd id="role">—</dd></div></dl>
+          <button id="run" disabled><svg><use href="#scan"/></svg><span>Run prediction</span></button>
+          <div class="model-name">Model <span id="model" class="mono">Loading…</span></div>
+        </div>
+      </section>
+    </div>
+    <section class="library" aria-labelledby="library-title">
+      <div class="library-heading"><h2 id="library-title"><svg><use href="#grid"/></svg>Sample clips</h2><span class="mono" id="library-count"></span></div>
+      <div id="samples" class="samples"></div>
+    </section>
+  </main>
+</body>
+</html>

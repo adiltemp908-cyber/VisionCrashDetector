@@ -1,0 +1,86 @@
+{
+  "split": "publisher",
+  "clips": 765,
+  "recording_groups": 36,
+  "operating_point": "standard",
+  "models": {
+    "detector": {
+      "model_sha256": "e566c4812b28027f4413ddb76609f132eb37b63a252e89e69ae4500e88f4372f",
+      "threshold": 0.5136080384254456,
+      "clips": 765,
+      "caught": 335,
+      "missed": 30,
+      "false_alarms": 136,
+      "true_negatives": 264,
+      "precision": 0.7112526539278131,
+      "recall": 0.9178082191780822,
+      "false_alarms_per_1000_negatives": 340.0,
+      "near_misses_flagged": 52
+    },
+    "expanded-detector": {
+      "model_sha256": "9216a026c34baed838b7d1a73b5da099187e5746fd40e18a152df3a1ff97ed86",
+      "threshold": 0.6224013566970825,
+      "clips": 765,
+      "caught": 342,
+      "missed": 23,
+      "false_alarms": 134,
+      "true_negatives": 266,
+      "precision": 0.7184873949579832,
+      "recall": 0.936986301369863,
+      "false_alarms_per_1000_negatives": 335.0,
+      "near_misses_flagged": 62
+    },
+    "temporal": {
+      "model_sha256": "017edf320c8c1ee4b264b18508f8ff3ec986fd0563b406e710f99e2fc19f3928",
+      "threshold": 0.5346934795379639,
+      "clips": 765,
+      "caught": 325,
+      "missed": 40,
+      "false_alarms": 59,
+      "true_negatives": 341,
+      "precision": 0.8463541666666666,
+      "recall": 0.8904109589041096,
+      "false_alarms_per_1000_negatives": 147.5,
+      "near_misses_flagged": 29
+    },
+    "contact": {
+      "model_sha256": "76c3aec5823a52b42e74d32f0f86fceb68107d8aa4190274cfd3782076476c00",
+      "threshold": 0.3683129847049713,
+      "clips": 765,
+      "caught": 330,
+      "missed": 35,
+      "false_alarms": 64,
+      "true_negatives": 336,
+      "precision": 0.8375634517766497,
+      "recall": 0.9041095890410958,
+      "false_alarms_per_1000_negatives": 160.0,
+      "near_misses_flagged": 34
+    },
+    "encounter-expert": {
+      "model_sha256": "42df14932e6b9ca4d1dadc7c1550e84ac2ac6288270eab2dcdca2ffd51fa8321",
+      "threshold": 0.20778512954711914,
+      "clips": 765,
+      "caught": 338,
+      "missed": 27,
+      "false_alarms": 59,
+      "true_negatives": 341,
+      "precision": 0.8513853904282116,
+      "recall": 0.9260273972602739,
+      "false_alarms_per_1000_negatives": 147.5,
+      "near_misses_flagged": 26
+    },
+    "regional": {
+      "model_sha256": "cdf456b07e128e22eb8302a7ffb586600113556770c7665a36f18a39432eb05f",
+      "threshold": 0.41879498958587646,
+      "clips": 765,
+      "caught": 334,
+      "missed": 31,
+      "false_alarms": 43,
+      "true_negatives": 357,
+      "precision": 0.8859416445623343,
+      "recall": 0.915068493150685,
+      "false_alarms_per_1000_negatives": 107.5,
+      "near_misses_flagged": 21
+    }
+  }
+}

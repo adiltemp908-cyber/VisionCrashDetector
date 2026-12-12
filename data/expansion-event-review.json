@@ -1,0 +1,247 @@
+[
+  {
+    "path": "data/vru/VRU_videos/CAP_DATA/VRU_43.mp4",
+    "sha256": "ce4a79fd9b79f4415a735bddb8b901b302e5d3466267f9d42cc546434250cc49",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/CAP_DATA/VRU_44.mp4",
+    "sha256": "ff39b5ecca842b96d3390d3cb0c8923bbdac85e2449cdb82640db48447328e74",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/CAP_DATA/VRU_45.mp4",
+    "sha256": "a1c58e24c51dd2c4dc8a70d95bc1f385da3d433849c1d710c0c78703e80c7f17",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/CAP_DATA/VRU_58.mp4",
+    "sha256": "d3a96c848f1a26b6c1e0d64b4b7a13b20233da904492c50c13a6681c22e7353f",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/CAP_DATA/VRU_182.mp4",
+    "sha256": "2f7b91797831d224b9e4ec249b33c103102ab5db720c2bcbb7b22f06bbcd78a2",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/CAP_DATA/VRU_284.mp4",
+    "sha256": "927a4fbb30a46c76ba4fe0234592dde3951eb99260a86c99eaf418433282f4f7",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/DADA_2000/VRU_206.mp4",
+    "sha256": "177573042c8b50e6118a215ed8da201f551832bedef47911b3842d620928afb5",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/DoTA/VRU_2.mp4",
+    "sha256": "714d615c44885946f66659840f53f602d710ec94a9702a990a70d87b16b82fe2",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/DoTA/VRU_5.mp4",
+    "sha256": "d8882e526d91fe2f346e70bec325af450660f1dc1e92f89bb5a91b4526836ffb",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/DoTA/VRU_7.mp4",
+    "sha256": "4ab4986464a9be79adb8e7ff03fa3cd1caa41a3954983d5ddf6848080c36406b",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/DoTA/VRU_31.mp4",
+    "sha256": "a34d31e21e9fae579c56cbe395a8b9b58d39182677e2a7cbfcd09a7367bc41f9",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/DoTA/VRU_33.mp4",
+    "sha256": "2af669ef30a842469f3d38b4e5fef02341fd4024bc21e537bd4012c01a6d2c2b",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/DoTA/VRU_61.mp4",
+    "sha256": "b74faba26db1deeeb8abb9be52c74f1f58ecc0ad5adfea7e2baff0943a6574be",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_69.mp4",
+    "sha256": "32bc7e7a4da8b10b47fed7285dd4e2304bf82c729a91dd411230b55a67710f44",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_72.mp4",
+    "sha256": "44b8f07706b8e49b91ede0f666f7d02732b25ee4fa094af6e40b7f94ffaf9ad9",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_76.mp4",
+    "sha256": "187a8b1fe8b3fd2545ce31a9712241bbd04ad178604c08ae33ca9d5029d8ad87",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_90.mp4",
+    "sha256": "b5b40624e497f40ff65083f2d5ee916c6d3b4901017960e03aa9d40c2a7cd99e",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_91.mp4",
+    "sha256": "a12ea520c6b5d9f8cde709262c190523db180b6d4372ee2187652a5065b3470d",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_104.mp4",
+    "sha256": "dd2b8585edd33f7ac57f92530586f9af12093fce0a80a9056f635e99a4f9cb90",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_107.mp4",
+    "sha256": "b42c48fb71cef294b45ff5d33e0585c52cb0c1bc126d87af711ee2bda94b4d4a",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_169.mp4",
+    "sha256": "19fbc1e14458b7a20f38e2c6e6d3faa4fa40cc7ae4d31af5787e4d09f57b01bb",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_249.mp4",
+    "sha256": "3a16383e260087017b668c1ee3107bc2051779a339a85be58252ce1c63a80572",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_345.mp4",
+    "sha256": "253200b2fdecb2d4e53ed01b9dc9f346dc5c173784ba159e1a2f0fca719e6ce3",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_355.mp4",
+    "sha256": "f63ea0395e8a244d3b607da45064e277b54ca2e085267fe1ebe113f8a6c20591",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_356.mp4",
+    "sha256": "1dd79948278507f353465e45f122e7fee299f431e1c0a5c104dd6d9b8339fd6f",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_357.mp4",
+    "sha256": "131c30480410c661262737052ca11214d49c83221a7cc52203ac016e8675f1f8",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_358.mp4",
+    "sha256": "e345ef7d2421f384b896237e87a6f83ebaeb0cd12c762974ad016afb1c6ad200",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_372.mp4",
+    "sha256": "01dcaa44fa0f315098a1711a1f5a876df6ffcfc7ed5d513995d1dab163f5ba22",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_374.mp4",
+    "sha256": "29c2802f195629bb2fc39f75d6f67a7fb5cc94b0285fc4c97b793d0e5f745869",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_377.mp4",
+    "sha256": "6416cbf8c3b4d62465fcfe5d5b2269f3f969e565d5b7e8e7a3e12f1b03f01eca",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_382.mp4",
+    "sha256": "6e9d67a33be63904beb7a8ffa832fed2dd71aba1ead0e3c494a7c130aa1be8da",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": true
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_384.mp4",
+    "sha256": "5adbe687ec1f984de934c3162dc2687801612d64f460896c044acec8c03c6584",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_385.mp4",
+    "sha256": "48045314259f5a6890d6f7d63306de05fa16af9485654e43519de86d08c3e4ad",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_386.mp4",
+    "sha256": "34195c9e700462c9d0a058154cd6859476c6ad3beceecb8e750f3c81a0d6a907",
+    "label": "ambiguous",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  },
+  {
+    "path": "data/vru/VRU_videos/MANUAL_DATA/VRU_389.mp4",
+    "sha256": "36289497bbe660dc56908dc9534dd69e8639558ff2bf6df8a70276c424d3b541",
+    "label": "no_crash",
+    "method": "publisher_caption_and_single_model_visual_screen_10_frames",
+    "near_miss": false
+  }
+]

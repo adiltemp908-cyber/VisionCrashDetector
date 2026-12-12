@@ -1,0 +1,87 @@
+{
+  "split": "publisher",
+  "manifest_sha256": "855eaef0ad3b1945830ea1a342cb86a47f7125c6da37cbabda636fa6634d66e0",
+  "reference_sha256": "017edf320c8c1ee4b264b18508f8ff3ec986fd0563b406e710f99e2fc19f3928",
+  "candidate_sha256": "cdf456b07e128e22eb8302a7ffb586600113556770c7665a36f18a39432eb05f",
+  "recording_groups": 36,
+  "modes": {
+    "standard": {
+      "previous": {
+        "clips": 765,
+        "caught": 325,
+        "missed": 40,
+        "false_alarms": 59,
+        "near_misses": 63,
+        "near_miss_false_alarms": 29,
+        "precision": 0.8463541666666666,
+        "recall": 0.8904109589041096
+      },
+      "candidate": {
+        "clips": 765,
+        "caught": 334,
+        "missed": 31,
+        "false_alarms": 43,
+        "near_misses": 63,
+        "near_miss_false_alarms": 21,
+        "precision": 0.8859416445623343,
+        "recall": 0.915068493150685
+      },
+      "decision_changes": {
+        "newly_missed_crashes": 10,
+        "near_miss_alarms_removed": 10,
+        "crashes_recovered": 19,
+        "new_near_miss_alarms": 2
+      },
+      "all_three_improve": true,
+      "paired_group_95pct_interval_pp": {
+        "precision": [
+          0.8546870803115739,
+          13.373358977978537
+        ],
+        "recall": [
+          -7.692307692307699,
+          3.999999999999993
+        ]
+      }
+    },
+    "high_recall": {
+      "previous": {
+        "clips": 765,
+        "caught": 357,
+        "missed": 8,
+        "false_alarms": 113,
+        "near_misses": 63,
+        "near_miss_false_alarms": 48,
+        "precision": 0.7595744680851064,
+        "recall": 0.9780821917808219
+      },
+      "candidate": {
+        "clips": 765,
+        "caught": 352,
+        "missed": 13,
+        "false_alarms": 90,
+        "near_misses": 63,
+        "near_miss_false_alarms": 35,
+        "precision": 0.7963800904977375,
+        "recall": 0.9643835616438357
+      },
+      "decision_changes": {
+        "newly_missed_crashes": 8,
+        "near_miss_alarms_removed": 14,
+        "crashes_recovered": 3,
+        "new_near_miss_alarms": 1
+      },
+      "all_three_improve": false,
+      "paired_group_95pct_interval_pp": {
+        "precision": [
+          0.20782508492660362,
+          9.642880826070481
+        ],
+        "recall": [
+          -8.333333333333337,
+          -0.588235294117645
+        ]
+      }
+    }
+  }
+}
