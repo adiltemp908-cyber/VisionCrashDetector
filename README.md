@@ -20,11 +20,10 @@ The setup script creates `.venv` and installs PyTorch and the video decoder. For
 
 ## 2. Download the trained model
 
-The regional checkpoint is a 371 MB file attached to the [model release](https://github.com/adiltemp908-cyber/VisionCrashDetector/releases/tag/v1.0.0). From the project folder, download it into `models`.
+Run this command from the project folder. It downloads the 371 MB checkpoint in 12 parts, checks its SHA-256 checksum, and saves it as `models/release-7500-regional.pt`. [Model release](https://github.com/adiltemp908-cyber/VisionCrashDetector/releases/tag/v1.0.0)
 
 ```powershell
-New-Item -ItemType Directory -Force models | Out-Null
-curl.exe -fL https://github.com/adiltemp908-cyber/VisionCrashDetector/releases/download/v1.0.0/release-7500-regional.pt -o models/release-7500-regional.pt
+.\run.ps1 fetch model
 ```
 
 The checkpoint includes the VideoMAE encoder, crash classifiers and decision threshold. Once the packages and model are installed, prediction runs offline.

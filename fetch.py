@@ -163,6 +163,42 @@ def checkpoint():
         print("Fetched", name, flush=True)
 
 
+def regional_model():
+    target = local("models/release-7500-regional.pt")
+    expected = "cdf456b07e128e22eb8302a7ffb586600113556770c7665a36f18a39432eb05f"
+    release = "https://github.com/adiltemp908-cyber/VisionCrashDetector/releases/download/v1.0.0"
+    if target.exists() and digest(target) == expected:
+        print("Ready", target.name)
+        return
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=target.parent) as folder, requests.Session() as session:
+        assembled = Path(folder) / target.name
+        with assembled.open("wb") as output:
+            for part in range(1, 13):
+                start = output.tell()
+                size = min(32 * 1024**2, 371247529 - start)
+                for attempt in range(3):
+                    output.seek(start)
+                    output.truncate()
+                    try:
+                        with session.get(f"{release}/{target.name}.part{part:02d}",
+                                         stream=True, timeout=(20, 120)) as response:
+                            response.raise_for_status()
+                            for chunk in response.iter_content(1024 * 1024):
+                                output.write(chunk)
+                        if output.tell() - start != size:
+                            raise OSError(f"Incomplete checkpoint part {part}")
+                        break
+                    except (OSError, requests.RequestException):
+                        if attempt == 2:
+                            raise
+                print(f"Downloaded checkpoint part {part}/12", flush=True)
+        if digest(assembled) != expected:
+            raise ValueError("Regional checkpoint failed its SHA-256 check")
+        assembled.replace(target)
+    print("Ready", target.name)
+
+
 def expansion():
     from crashdetector.transfer import download
     from crashdetector.cycleclips import fetch, recordings, clip_path
@@ -196,7 +232,7 @@ def expansion():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("source", choices=["ccd", "checkpoint", "pilot", "cuda-wheel","expansion"])
+    parser.add_argument("source", choices=["ccd", "checkpoint", "model", "pilot", "cuda-wheel","expansion"])
     parser.add_argument("--per-class", type=int, default=64)
     args = parser.parse_args()
     if args.source == "cuda-wheel":
@@ -204,6 +240,8 @@ if __name__ == "__main__":
         download("https://download-r2.pytorch.org/whl/cu126/torch-2.9.1%2Bcu126-cp313-cp313-win_amd64.whl",
                  ".cache/wheels/torch-2.9.1+cu126-cp313-cp313-win_amd64.whl",
                  "625703f377a53e20cade81291ac742f044ea46a1e86a3949069e62e321025ba3")
+    elif args.source == "model":
+        regional_model()
     elif args.source == "expansion":
         expansion()
     elif args.source == "pilot":

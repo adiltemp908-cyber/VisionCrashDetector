@@ -4,7 +4,7 @@
 
 `release-7500-regional.pt` uses the VideoMAE base model from the Multimedia Computing Group at Nanjing University. The starting weights were fine-tuned on Kinetics-400. VisionCrashDetector adds temporal and regional classifiers trained on labeled road footage, plus a threshold selected on separate calibration recordings. The model card lists CC BY-NC 4.0. Retain the attribution and noncommercial terms when sharing the weights. [Original checkpoint, revision 488eb9a](https://huggingface.co/MCG-NJU/videomae-base-finetuned-kinetics/tree/488eb9a) · [VideoMAE paper](https://arxiv.org/abs/2203.12602) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 
-| Release file | Size in bytes | SHA-256 |
+| Assembled checkpoint | Size in bytes | SHA-256 |
 |---|---:|---|
 | `release-7500-regional.pt` | 371247529 | `cdf456b07e128e22eb8302a7ffb586600113556770c7665a36f18a39432eb05f` |
 
